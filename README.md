@@ -83,10 +83,10 @@
 - UI/UX design and social media internship project.
 
 **SURAKSHA – AI-Powered Landslide Monitoring & Emergency Response System**
-- 🏆 Collaborative group project developed for Smart India Hackathon 2026.
-- 🌍 Focused on landslide risk assessment, monitoring and emergency response.
-- 🗺️ Integrated OpenStreetMap-based road network routing.
-- **Tech Stack:** TypeScript · Python · Machine Learning · OpenStreetMap
+- Collaborative group project developed for Smart India Hackathon 2026.
+- Focused on landslide risk assessment, monitoring and emergency response.
+- Integrated OpenStreetMap-based road network routing.
+- Tech Stack: TypeScript · Python · Machine Learning · OpenStreetMap
 
 ## 🏆 Achievements & Recognition
 
